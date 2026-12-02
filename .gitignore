@@ -1,0 +1,29 @@
+# Eclipse IDE workspace
+.metadata/
+
+# Maven build output
+**/target/
+
+# Node.js dependencies
+synapse_frontend/node_modules/
+
+# Frontend production build
+synapse_frontend/dist/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
